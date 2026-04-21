@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+checkpoints/*.json
+uploads/
+outputs/
+.DS_Store

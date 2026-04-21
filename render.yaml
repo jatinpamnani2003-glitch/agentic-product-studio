@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: agentic-product-studio
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --timeout 600
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false

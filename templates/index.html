@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Agentic Product Studio</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>Agentic Product Studio</h1>
+    <nav class="tabs">
+      <button data-tab="upload" class="active">1. Upload</button>
+      <button data-tab="preview" disabled>2. Preview</button>
+      <button data-tab="results" disabled>3. Results</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-upload" class="tab active">
+      <div id="dropzone" class="dropzone">
+        <p>Drag a CSV or TSV file here</p>
+        <p class="muted">or click to choose a file</p>
+        <input type="file" id="file-input" accept=".csv,.tsv,.txt" hidden>
+      </div>
+      <p id="upload-status" class="muted"></p>
+    </section>
+
+    <section id="tab-preview" class="tab">
+      <div id="preview-summary"></div>
+      <div class="toolbar">
+        <button id="start-btn" class="primary">Start Generation</button>
+      </div>
+      <table id="preview-table" class="data-table">
+        <thead>
+          <tr><th>Handle</th><th>Current Title</th><th>Price</th><th>Has Body</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="tab-results" class="tab">
+      <div id="progress-bar-wrap"><div id="progress-bar"></div></div>
+      <p id="progress-text" class="muted"></p>
+      <div class="toolbar">
+        <button id="download-import" disabled>Download Import CSV</button>
+        <button id="download-review" disabled>Download Review CSV</button>
+      </div>
+      <table id="results-table" class="data-table">
+        <thead>
+          <tr>
+            <th>Handle</th>
+            <th>Current Title</th>
+            <th>Agentic Title</th>
+            <th>Chars</th>
+            <th>Agentic Description</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

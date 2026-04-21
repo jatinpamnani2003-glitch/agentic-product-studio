@@ -1,0 +1,1769 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option1 Linked To,Option2 Name,Option2 Value,Option2 Linked To,Option3 Name,Option3 Value,Option3 Linked To,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Unit Price Total Measure,Unit Price Total Measure Unit,Unit Price Base Measure,Unit Price Base Measure Unit,Variant Barcode,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Google Shopping / Google Product Category,Google Shopping / Gender,Google Shopping / Age Group,Google Shopping / MPN,Google Shopping / Condition,Google Shopping / Custom Product,Google Shopping / Custom Label 0,Google Shopping / Custom Label 1,Google Shopping / Custom Label 2,Google Shopping / Custom Label 3,Google Shopping / Custom Label 4,About Content (product.metafields.custom.about_content),Agent Description (product.metafields.custom.agent_description),Agent Title (product.metafields.custom.agent_title),FAQ Content (product.metafields.custom.faq_content),Product Custom Schema (product.metafields.custom.product_custom_schema),Product FAQ (product.metafields.custom.product_faq),Product subscription details title (product.metafields.custom.product_subscription_details_title),Product subtitle (product.metafields.custom.product_subtitle),Smartrr bundle badge title (product.metafields.custom.smartrr_bundle_badge_title),Smartrr bundle button label (product.metafields.custom.smartrr_bundle_button_label),Smartrr bundle title (product.metafields.custom.smartrr_bundle_title),Smartrr card background (product.metafields.custom.smartrr_card_background),Smartrr card badge color (product.metafields.custom.smartrr_card_badge_color),Smartrr card content color (product.metafields.custom.smartrr_card_content_color),Google: Custom Product (product.metafields.mm-google-shopping.custom_product),Hide from search engines (product.metafields.seo.hidden),Allergen information (product.metafields.shopify.allergen-information),Dietary preferences (product.metafields.shopify.dietary-preferences),Food product form (product.metafields.shopify.food-product-form),Subscription type (product.metafields.shopify.subscription-type),Complementary products (product.metafields.shopify--discovery--product_recommendation.complementary_products),Related products (product.metafields.shopify--discovery--product_recommendation.related_products),Related products settings (product.metafields.shopify--discovery--product_recommendation.related_products_display),Search product boosts (product.metafields.shopify--discovery--product_search_boost.queries),Variant Image,Variant Weight Unit,Variant Tax Code,Cost per item,Included / United States,Price / United States,Compare At Price / United States,Status
+creamy-pistachio-salad-bowl,Creamy Pistachio Salad Bowl,"<p><strong>Fresh | Nutritious | Convenient</strong><br>Crack into your cravings with the nutty flavors of crunchy pistachios and a splash of spice from Cindy's Kitchen Dressing, placed on top of a bed of delicious Planted Detroit greens.<br></p>
+<p><strong>Delicious Salad Greens</strong><br><em>Frill | Kale | Pak Choi | Pea Shoots | Romaine</em><br>No Herbicides and Pesticides<br>Grown 365 Days Indoors <br>Uses Less Water than Outdoor Farming</p>
+<p><strong>Ingredient List</strong><br>Ingredients: SPICY PISTACHIO DRESSING [Filtered Water, Organic Sunflower Oil, Organic Pistachio Butter, Organic Maple Syrup, Organic White Balsamic Vinegar (Organic Wine Vinegar, Organic Concentrated Grape Must), Organic Agave Syrup, Organic Hawaiian Ginger, Organic White Vinegar, Organic Sesame Tahini, Organic Cilantro, Organic Lime<br>Juice Concentrate, Sea Salt, Organic Crushed Red Pepper, Xanthan Gum, Organic Green Tea, Organic Cayenne Pepper], 5 VARIETY GREENS MIX [Golden Frill, Red Russian Kale, Rubi Pak Choi, Grey Dwarf Pea, Parris Island Romaine], CHICKPEAS [Cooked Dried Chick Peas, Water, Salt, Disodium EDTA (To Preserve Color)], PARMESAN CHEESE [Pasteurized Part-Skim Cow's Milk, Cheese Cultures, Salt, Enzymes, Potato Starch And Powdered<br>Cellulose Added To Prevent Caking, Natamycin (A Natural Mold Inhibitor)], PISTACHIOS [Raw Pistachios]<br></p>
+<p><strong>Allergen Information</strong><br>Contains Milk, Tree Nuts (Pistachios), Sesame<br></p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,"Bundle Only, Salad Bowls, Wholesale",true,Title,Default Title,,,,,,,,,0.0,,-2610,deny,manual,10.50,,true,false,,,,,0-94776-23972-6,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/1_09f3b481-7cf5-4c88-94cd-89561a265666.jpg?v=1756137628,1,"",false,Creamy Pistachio Salad Bowl: Healthy & Fresh Delivered,"Crack into your cravings with the nutty flavors of crunchy pistachios and a splash of spice from Cindy's Kitchen Dressing, placed on top of a bed of delicious Planted Detroit greens.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""WebPage"",
+  ""name"": ""Planted Detroit"",
+  ""breadcrumb"": {
+    ""@type"": ""BreadcrumbList"",
+    ""itemListElement"": [
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 1,
+        ""name"": ""Home"",
+        ""item"": ""https://planteddetroit.com/""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 2,
+        ""name"": ""Menu"",
+        ""item"": ""https://planteddetroit.com/pages/our-menu""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Protein Fusion Salad Bowl"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/protein-fusion-salad-bowl""
+      }
+    ]
+  },
+  ""mainEntity"": {
+    ""@type"": ""Product"",
+    ""name"": ""Protein Fusion Salad Bowl"",
+    ""description"": ""Elevate your mealtime with protein-packed ingredients, omega-3 enhanced dressing and nutritious greens to satisfy your cravings and fuel your day."",
+    ""image"": [
+      ""https://planteddetroit.com/cdn/shop/files/1_a44aa779-f224-4035-8f47-3f3ea61400f7_1000x1000.png?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/2_bc27df53-a363-4306-a8ca-8f9a9968d75c_1000x1000.png?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/3_8e6236e2-efc7-403f-b6c3-2affe2351b81_1000x1000.png?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/ProteinFusionwithFlowers_1000x1000.heic?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_2_1000x1000.png?v=1736000706""
+    ],
+    ""sku"": ""Protein_Fusion_Salad_Bowl"",
+    ""category"": ""Food"",
+    ""offers"": {
+      ""@type"": ""Offer"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""10.50"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/protein-fusion-salad-bowl""
+    },
+    ""isRelatedTo"": [
+      {
+        ""@type"": ""Product"",
+        ""name"": ""5 Variety Greens Mix - 3oz"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""8.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""Garden Mix Microgreens"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""5.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""25 Count Edible Flower Mix"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""15.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""Original Diced Grilled Chicken Breasts"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""2.50""
+        }
+      }
+    ]
+  }
+}
+</script>",,,LETTUCE spice up your day!,,,,,,,,,milk; sesame; nuts,vegetarian; gluten-free,,,,,,,,lb,,,true,,,active
+creamy-pistachio-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/2_2a5225d5-6b65-4996-8e9d-2f24f2db4469.jpg?v=1756137628,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+creamy-pistachio-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/3.jpg?v=1756137628,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+creamy-pistachio-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitled_design_-_2025-08-25T112613.699.jpg?v=1756137628,4,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+5-variety-greens-mix-3oz,5 Variety Greens Mix - 3oz,"<p><strong>Fresh | Nutritious | Convenient</strong><br>Enjoy the same nutrient-dense baby greens used in our salad bowls to create your own salad.  Get creative with your favorite dressings and toppings!  No pesticides or herbicides and grown in a farm with the highest standard for food safety, so open and enjoy.<br></p>
+<p><strong>Delicious Salad Greens</strong><br><em>Frill | Kale | Pak Choi | Pea Shoots | Romaine</em><br>No Herbicides and Pesticides<br>Grown 365 Days Indoors <br>Uses Less Water than Outdoor Farming</p>
+<p><strong>Ingredients &amp; More</strong><br>Scarlet and Golden Frills, Kale, Rubi Pak Choi, Parris Island Romaine, and Pea Shoots</p>
+<p><strong>Allergen Information:<br></strong>None</p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items > Prepared Foods > Prepared Meals & Entrées",Greens,"",true,Title,Default Title,,,,,,,,,85.048569375,,0,deny,manual,8.00,,true,false,,,,,8-50028-88711-0,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/JustTheGreens_2_1000x1000_764a7bb8-5093-424b-8172-449b571243f7.webp?v=1740168182,1,"",false,Mixed Greens Delivery in Detroit | 5-Variety Salad Mix,"Enjoy a 5-Variety Greens Mix delivered fresh to Detroit, Warren, Berkley, Royal Oak, Ferndale, Hamtramck, Southfield, Oak Park, Hazel Park & Highland Park.",499988,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""5 Variety Greens Mix - 3oz"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/5-variety-greens-mix""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""5 Variety Greens Mix - 3oz"",
+     ""description"": ""Enjoy the same nutrient-dense baby greens used in our salad bowls to create your own salad.  Get creative with your favorite dressings and toppings!  No pesticides or herbicides and grown in a farm with the highest standard for food safety, so open and enjoy."",
+     ""image"": [
+""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",   ""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofUntitled_2_1000x1000.jpg?v=1720665095"",
+     ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_43_1000x1000.jpg?v=1720665224""
+     ],
+    ""sku"": ""5_Variet_ Greens_Mix _ 3oz"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""8.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/5-variety-greens-mix""
+  }
+}
+]
+}
+</script>",,,Greens so Fresh you'll Freak,,,,,,,,,,,,,,,,,,oz,,,true,,,active
+25-count-edible-flower-mix,25 Count Edible Flower Mix,"<p data-renderer-start-pos=""195"">Unleash culinary creativity with Planted Detroit’s edible flower mixes</p>
+<p data-renderer-start-pos=""280"">Elevate your culinary creations with our year-round edible flowers featuring a stunning selection of Viola, Borage, Snapdragon, Zinnias, Nasturtium, and Dianthus to name a few. Add vibrant colors to your dishes, desserts and drinks. Grown indoors, 365 days a year.<br>No herbicides or pesticides.</p>
+<p data-renderer-start-pos=""575"">Available in 25 count ($15) or 50 count ($25). If you are looking for specific varieties and/or colors please send us an email at<br><a class=""css-tgpl01"" data-renderer-mark=""true"" title=""mailto:hello@planteddetroit.com"" href=""https://web.archive.org/web/20250806015843/mailto:hello@planteddetroit.com"" data-testid=""link-with-safety"">hello@planteddetroit.com</a></p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items","",Wholesale,true,Title,Default Title,,,,,,,,,0.0,,-6,deny,manual,15.00,,true,true,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitleddesign_44_1000x1000_d92839c1-d0b9-4e57-b765-72fff8d0d9c4.webp?v=1740168182,1,"",false,Edible Flowers in Detroit | 25-Count Fresh Bloom Mix,"Explore vibrant edible flowers grown indoors in Detroit. Add color to salads, desserts, and drinks with pesticide-free blooms available across Metro Detroit.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""25 Count Edible Flower Mix"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/25-count-edible-flower-mix""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""25 Count Edible Flower Mix"",
+     ""description"": ""Elevate your culinary creations with our year-round edible flowers featuring a stunning selection of Viola, Borage, Snapdragon, Zinnias, Nasturtium, and Dianthus to name a few. Add vibrant colors to your dishes, desserts and drinks. Grown indoors, 365 days a year. No herbicides or pesticides."",
+     ""image"": [
+     ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+     ""https://planteddetroit.com/cdn/shop/files/image1_4_1000x1000.jpg?v=1720670427"",
+     ""https://planteddetroit.com/cdn/shop/files/image0_4_1000x1000.jpg?v=1720670427"",
+     ""https://planteddetroit.com/cdn/shop/files/image2_2_1000x1000.jpg?v=1720670423""
+     ],
+    ""sku"": ""25_Count_Edible_Flower_mix"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""15.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/25-count-edible-flower-mix25_Count_Edible_Flower_mix""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+garden-mix-microgreens,Garden Mix Microgreens,"<p><span style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Elevate your salad or inspire your inner chef by adding microgreens packed with nutrients and flavor to your dish.  Although small, microgreens have an abundance of nutrient benefits. Grown indoors in Detroit, 365 days a year, with no pesticides or herbicides.  Size is 1 ounce, includes a variety of microgreens ideal for home cooking or additional flavor and nutrients in your salad. </span></p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Microgreens,"",true,Title,Default Title,,,,,,,,MCG-GAR,0.0,,-6,deny,manual,5.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitleddesign_57.jpg?v=1746116304,1,"",false,Garden Mix Microgreens: Farm-Fresh Flavor,"Savor Detroit’s garden mix microgreens, ideal for salads, sandwiches, and garnishes. Locally grown, fresh, and full of flavor.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Garden Mix Microgreens"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Garden Mix Microgreens"",
+     ""description"": ""Elevate your salad or inspire your inner chef by adding microgreens packed with nutrients and flavor to your dish.  Although small, microgreens have an abundance of nutrient benefits. Grown indoors, 365 days a year, with no pesticides or herbicides.  Size is 1 ounce, includes a variety of microgreens ideal for home cooking or additional flavor and nutrients in your salad.  Grown in Detroit, packed by Balance Fresh."",
+     ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+    ""sku"": ""Garden_Mix_Microgreens"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""5.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+original-diced-grilled-chicken-breasts,Original Diced Grilled Chicken Breasts,"<h3>
+<meta charset=""utf-8""> <span></span><span></span><span>Nutritional info</span>
+</h3>
+<p><span><meta charset=""utf-8"">Calories - 110 </span></p>
+<p><span>Protein - 22g </span></p>
+<p><span>Saturated Fat - 1g </span></p>
+<p><span>Sodium - 260mg </span></p>
+<p><span>Sugar - 0g </span></p>
+<p><span>Sugar Free - SF </span></p>
+<p><span>Gluten Free - GF </span></p>
+<p><span>Keto Friendly - KF</span></p>
+<h3><span><meta charset=""utf-8"">Product handling</span></h3>
+<p><span><meta charset=""utf-8"">Perishable. Keep refrigerated</span></p>
+<h3><span><meta charset=""utf-8"">How to prepare</span></h3>
+<p><span><meta charset=""utf-8"">Enjoy hot or cold. Microwave in bag for 30 seconds or until hot.</span></p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items > Prepared Foods > Prepared Meals & Entrées","","",true,Title,Default Title,,,,,,,,,0.0,,-25,deny,manual,2.50,,true,true,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/image_13_1.webp?v=1735924797,1,"",false,Grilled Chicken for Salads: Protein-Packed Freshness,"Enhance your meals with perfectly grilled chicken breasts. High-protein, locally sourced, and ideal for salads or healthy recipes.",499988,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Original Diced Grilled Chicken Breasts"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/original-diced-grilled-chicken-breasts""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Original Diced Grilled Chicken Breasts"",
+     ""description"": ""Diced Grilled Chicken Breasts."",
+     ""image"": [
+     ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+     ""https://planteddetroit.com/cdn/shop/files/image_14_1000x1000.webp?v=1735924797""
+     ],
+    ""sku"": ""Original_Diced_Grilled_Chicken_Breasts"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""2.50"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/original-diced-grilled-chicken-breasts""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+original-diced-grilled-chicken-breasts,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/image_14.webp?v=1735924797,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+broccoli-microgreens-1,Broccoli Microgreens,"<p><span>Power up your body with the power of broccoli microgreens.  Mix them into your salad, pop them atop your avocado toast, or blend them into your smoothie!  Either way, your immune system will love the antioxidants and vitamins that are packed into these tiny plants.  Grown indoors, 365 days a year, with no pesticides or herbicides.  Size is 2 ounce, includes micro broccoli.  Grown in Detroit, packed by Balance Fresh.</span></p>
+<div class=""WaaZC"">
+<div class=""rPeykc pyPiTc"" data-hveid=""CDYQAQ"" data-ved=""2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQo_EKegQINhAB""><span data-huuid=""11878074009068945321""><span>Vitamins:</span><span></span></span></div>
+</div>
+<div class=""WaaZC"">
+<ul data-hveid=""CEcQAQ"" data-ved=""2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQm_YKegQIRxAB"">
+<li>
+<span data-huuid=""11878074009068945244""><span><strong>Vitamin A:</strong></span><span> </span></span><span data-huuid=""11878074009068943853""><span>Important for vision, immune function, and cell growth.</span><span></span></span>
+</li>
+<li>
+<span data-huuid=""11878074009068945167""><span><strong>Vitamin C:</strong></span><span> </span></span><span data-huuid=""11878074009068943776""><span>A powerful antioxidant that helps protect the body from damage caused by free radicals.</span><span></span></span>
+</li>
+<li>
+<span data-huuid=""11878074009068945090""><span><strong>Vitamin E:</strong></span><span> </span></span><span data-huuid=""11878074009068943699""><span>Another antioxidant that supports cell health.</span></span>
+</li>
+<li>
+<strong>Vitamin K:</strong> <span data-huuid=""11878074009068943622"">Crucial for blood clotting and bone health.</span><span data-huuid=""11878074009068943622""></span>
+</li>
+</ul>
+<div class=""WaaZC"">
+<div class=""rPeykc pyPiTc"" data-hveid=""CJABEAE"" data-ved=""2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQo_EKegUIkAEQAQ""><span data-huuid=""11878074009068944936""><span>Minerals:</span><span></span></span></div>
+</div>
+<div class=""WaaZC"">
+<div class=""bsmXxe"" id=""xp0TaPfJCeOHw8cPtcKzmAY__97"">
+<div class=""bsmXxe"" id=""xp0TaPfJCeOHw8cPtcKzmAY__98"">
+<ul>
+<li>
+<span data-huuid=""11878074009068944859""><span><strong>Calcium:</strong></span><span> </span></span>Essential for strong bones and teeth.</li>
+<li>
+<strong>Magnesium:</strong> <span data-huuid=""11878074009068943391"">Involved in many bodily functions, including muscle and nerve function.</span>
+</li>
+<li>
+<strong>Iron:</strong> <span data-huuid=""11878074009068943314"">Necessary for carrying oxygen in the blood.</span>
+</li>
+<li>
+<strong>Other Minerals:</strong> <span data-huuid=""11878074009068943237"">Micro broccoli also provides potassium, zinc, and manganese.</span>
+</li>
+</ul>
+<a class=""H62xKc"" href=""https://web.archive.org/web/20251011035833/https://www.google.com/search?sca_esv=7b0f43a5d44a29e0&amp;q=Sulforaphane&amp;sa=X&amp;ved=2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQ4eYNegUIqAIQAw&amp;mstk=AUtExfAj5ivop9mtloI_z1CRy6nmMitGHa-8BJ6ft5bosWliR_sfuevQEkyQHr4AbeVXGVNlh8EKiOhL78AEDsaSErHQeAuijwMMwhjB-XY-gGM7G_WAwzV2bD2ivXjbVg0qb7nMiuge2h-WGLJ0u1QX6kCG4LwvAGknxrPfAGXKsGLU5Qn0VMts-jeZJ0C4wUTM1l8V&amp;csui=3"" role=""button"" data-hveid=""CKgCEAM"" tabindex=""0"" target=""_blank""><span class=""V8fWH""></span></a>
+<p><span>Antioxidants:</span></p>
+<div class=""vM0jzc"">
+<ul>
+<li>
+<span data-huuid=""11878074009068943083""><span><strong>Sulphoraphane:</strong>  A potent antioxidant found in high concentrations in broccoli microgreens.</span><span> </span></span>It has been linked to various health benefits, including reducing inflammation and potentially protecting against cancer.</li>
+<li>
+<strong>Other Antioxidants:</strong><span> </span> <span> </span><span>Microgreens are rich in other antioxidants, such as beta-carotene and flavonoids.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Microgreens,"",true,Title,Default Title,,,,,,,,MCG-BRO,0.0,,-27,deny,manual,8.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/broccoli.jpg?v=1746116304,1,"",false,Broccoli Microgreens: Healthy Living,"Boost your immune system with broccoli microgreens packed with antioxidants and vitamins. Locally grown, fresh, and full of flavor.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Garden Mix Microgreens"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Garden Mix Microgreens"",
+     ""description"": ""Elevate your salad or inspire your inner chef by adding microgreens packed with nutrients and flavor to your dish.  Although small, microgreens have an abundance of nutrient benefits. Grown indoors, 365 days a year, with no pesticides or herbicides.  Size is 1 ounce, includes a variety of microgreens ideal for home cooking or additional flavor and nutrients in your salad.  Grown in Detroit, packed by Balance Fresh."",
+     ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+    ""sku"": ""Garden_Mix_Microgreens"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""5.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+shipping-charges-on-addons,Shipping Charges on Addons,"",Planted Detroit,Product Add-Ons > Product Customization,"","",true,Title,Default Title,,,,,,,,,0.0,,0,deny,manual,15.00,,false,false,,,,,"",,,,false,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+broccoli-microgreens-addon,Broccoli Microgreens (Add-on),"<p><span style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Power up your body with the power of broccoli microgreens.  Mix them into your salad, pop them atop your avocado toast, or blend them into your smoothie!  Either way, your immune system will love the antioxidants and vitamins that are packed into these tiny plants.  Grown indoors in Detroit, 365 days a year, with no pesticides or herbicides.  Size is 2 ounce, includes micro broccoli.  </span></p>
+<div class=""WaaZC"">
+<div class=""rPeykc pyPiTc"" data-hveid=""CDYQAQ"" data-ved=""2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQo_EKegQINhAB""><span data-huuid=""11878074009068945321""><span>Vitamins:</span><span></span></span></div>
+</div>
+<div class=""WaaZC"">
+<ul data-hveid=""CEcQAQ"" data-ved=""2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQm_YKegQIRxAB"">
+<li>
+<span data-huuid=""11878074009068945244""><span><strong>Vitamin A:</strong></span><span> </span></span><span data-huuid=""11878074009068943853""><span>Important for vision, immune function, and cell growth.</span><span></span></span>
+</li>
+<li>
+<span data-huuid=""11878074009068945167""><span><strong>Vitamin C:</strong></span><span> </span></span><span data-huuid=""11878074009068943776""><span>A powerful antioxidant that helps protect the body from damage caused by free radicals.</span><span></span></span>
+</li>
+<li>
+<span data-huuid=""11878074009068945090""><span><strong>Vitamin E:</strong></span><span> </span></span><span data-huuid=""11878074009068943699""><span>Another antioxidant that supports cell health.</span></span>
+</li>
+<li>
+<strong>Vitamin K:</strong> <span data-huuid=""11878074009068943622"" style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Crucial for blood clotting and bone health.</span><span data-huuid=""11878074009068943622"" style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;""></span>
+</li>
+</ul>
+<div class=""WaaZC"">
+<div class=""rPeykc pyPiTc"" data-hveid=""CJABEAE"" data-ved=""2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQo_EKegUIkAEQAQ""><span data-huuid=""11878074009068944936""><span>Minerals:</span><span></span></span></div>
+</div>
+<div class=""WaaZC"">
+<div class=""bsmXxe"" id=""xp0TaPfJCeOHw8cPtcKzmAY__97"">
+<div class=""bsmXxe"" id=""xp0TaPfJCeOHw8cPtcKzmAY__98"">
+<ul>
+<li>
+<span data-huuid=""11878074009068944859""><span><strong>Calcium:</strong></span><span> </span></span>Essential for strong bones and teeth.</li>
+<li>
+<strong>Magnesium:</strong> <span data-huuid=""11878074009068943391"" style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Involved in many bodily functions, including muscle and nerve function.</span>
+</li>
+<li>
+<strong>Iron:</strong> <span data-huuid=""11878074009068943314"" style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Necessary for carrying oxygen in the blood.</span>
+</li>
+<li>
+<strong>Other Minerals:</strong> <span data-huuid=""11878074009068943237"" style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Micro broccoli also provides potassium, zinc, and manganese.</span>
+</li>
+</ul>
+<a class=""H62xKc"" href=""https://www.google.com/search?sca_esv=7b0f43a5d44a29e0&amp;q=Sulforaphane&amp;sa=X&amp;ved=2ahUKEwj3xMOR1YKNAxXjw_ACHTXhDGMQ4eYNegUIqAIQAw&amp;mstk=AUtExfAj5ivop9mtloI_z1CRy6nmMitGHa-8BJ6ft5bosWliR_sfuevQEkyQHr4AbeVXGVNlh8EKiOhL78AEDsaSErHQeAuijwMMwhjB-XY-gGM7G_WAwzV2bD2ivXjbVg0qb7nMiuge2h-WGLJ0u1QX6kCG4LwvAGknxrPfAGXKsGLU5Qn0VMts-jeZJ0C4wUTM1l8V&amp;csui=3"" role=""button"" data-hveid=""CKgCEAM"" tabindex=""0"" target=""_blank""><span class=""V8fWH""></span></a>
+<p><span style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Antioxidants:</span></p>
+<div class=""vM0jzc"">
+<ul>
+<li>
+<span data-huuid=""11878074009068943083""><span><strong>Sulphoraphane:</strong>  A potent antioxidant found in high concentrations in broccoli microgreens.</span><span> </span></span>It has been linked to various health benefits, including reducing inflammation and potentially protecting against cancer.</li>
+<li>
+<strong>Other Antioxidants:</strong>  <meta charset=""utf-8""> <span>Microgreens are rich in other antioxidants, such as beta-carotene and flavonoids.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Microgreens,"add-on, BYOB Add-on",true,Title,Default Title,,,,,,,,MCG-BRO,0.0,,-242,deny,manual,8.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/broccoli.jpg?v=1746116304,1,"",false,Broccoli Microgreens: Healthy Living,"Boost your immune system with broccoli microgreens packed with antioxidants and vitamins. Locally grown, fresh, and full of flavor.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Garden Mix Microgreens"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Garden Mix Microgreens"",
+     ""description"": ""Elevate your salad or inspire your inner chef by adding microgreens packed with nutrients and flavor to your dish.  Although small, microgreens have an abundance of nutrient benefits. Grown indoors, 365 days a year, with no pesticides or herbicides.  Size is 1 ounce, includes a variety of microgreens ideal for home cooking or additional flavor and nutrients in your salad.  Grown in Detroit, packed by Balance Fresh."",
+     ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+    ""sku"": ""Garden_Mix_Microgreens"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""5.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,fresh,,,,,,,lb,,,true,,,active
+original-diced-grilled-chicken-breasts-addon,Original Diced Grilled Chicken Breasts (Add-on),"<h3>
+<meta charset=""utf-8""> <span></span><span></span><span>Nutritional info</span>
+</h3>
+<p><span><meta charset=""utf-8"">Calories - 110 </span></p>
+<p><span>Protein - 22g </span></p>
+<p><span>Saturated Fat - 1g </span></p>
+<p><span>Sodium - 260mg </span></p>
+<p><span>Sugar - 0g </span></p>
+<p><span>Sugar Free - SF </span></p>
+<p><span>Gluten Free - GF </span></p>
+<p><span>Keto Friendly - KF</span></p>
+<h3><span><meta charset=""utf-8"">Product handling</span></h3>
+<p><span><meta charset=""utf-8"">Perishable. Keep refrigerated</span></p>
+<h3><span><meta charset=""utf-8"">How to prepare</span></h3>
+<p><span><meta charset=""utf-8"">Enjoy hot or cold. Microwave in bag for 30 seconds or until hot.</span></p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items > Prepared Foods > Prepared Meals & Entrées","","add-on, BYOB Add-on",true,Title,Default Title,,,,,,,,"",0.0,,-2819,deny,manual,2.50,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0609/5408/3527/files/image_13_1.webp?v=1735924797,1,"",false,Grilled Chicken for Salads: Protein-Packed Freshness,"Enhance your meals with perfectly grilled chicken breasts. High-protein, locally sourced, and ideal for salads or healthy recipes.",499988,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Original Diced Grilled Chicken Breasts"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/original-diced-grilled-chicken-breasts""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Original Diced Grilled Chicken Breasts"",
+     ""description"": ""Diced Grilled Chicken Breasts."",
+     ""image"": [
+     ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+     ""https://planteddetroit.com/cdn/shop/files/image_14_1000x1000.webp?v=1735924797""
+     ],
+    ""sku"": ""Original_Diced_Grilled_Chicken_Breasts"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""2.50"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/original-diced-grilled-chicken-breasts""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+original-diced-grilled-chicken-breasts-addon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/image_14.webp?v=1735924797,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ultimate-green-bundle,Ultimate Green Bundle,"<p><strong>Go Green<br></strong>Get creative with your salads at home!  This bundle includes 4 baby greens mixes and 3 microgreen mixes.  A perfect combination for those who go crazy over super fresh greens that last!</p>
+<p><strong></strong><strong>Inspire Us<br></strong>We are always trying new things, making new salads, and sampling new dressings.  If you find a combination you love, email us your ideas!  We love to collaborate with people on creating the products they desire.  Maybe your salad will find its way into our Fab Five Salad rotation!</p>
+<ul></ul>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,Salad Packs,true,Title,Default Title,,,,,,,,,0.0,,-274,deny,manual,47.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitled_design_69_1000x1000_1_1.webp?v=1737460343,1,"",false,Ultimate Green Bundle: Fresh Microgreens & Salads,"Dive into Detroit’s freshest greens with the Ultimate Green Bundle, featuring locally grown microgreens and salads, straight from our farm.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Ultimate Green Bundle"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/ultimate-green-bundle""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Ultimate Green Bundle"",
+     ""description"": ""Get creative with your salads at home!  This bundle includes 4 baby greens mixes and 3 microgreen mixes.  A perfect combination for those who go crazy over super fresh greens that last!"",
+     ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitled_design_69_1000x1000.jpg?v=1728494698"",
+     ""sku"": ""Ultimate_Green_Bundle"",
+     ""category"": ""Food"",
+     ""offers"": [
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""One-Time Purchase"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""47.00"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/ultimate-green-bundle"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""47.00"",
+        ""priceCurrency"": ""USD"",
+        ""unitText"": ""each""
+      }
+    },
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""Weekly Subscription"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""44.65"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/ultimate-green-bundle"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""44.65"",
+        ""priceCurrency"": ""USD"",
+        ""billingDuration"": ""P1W"",
+        ""unitText"": ""per week""
+      }
+    }
+  ],
+  ""isRelatedTo"": [
+        {
+          ""@type"": ""Product"",
+          ""name"": ""5 Variety Greens Mix - 3oz"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""8.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Garden Mix Microgreens"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""5.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""25 Count Edible Flower Mix"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""15.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Original Diced Grilled Chicken Breasts"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""2.50""
+          }
+        }
+      ]
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+gift-card,Gift Card,"<p>Gift cards are a great way to treat a friend or family member to fresh, convenient, locally grown Planted products!  To proceed to checkout, you will need to enter a qualified zipcode (48207 if outside the delivery zone) and select a delivery date.  You will receive an email with your gift card code to be used online only.  Contact us with any questions at hello@planteddetroit.com!</p>",Planted Detroit,Gift Cards,"","",true,Denominations,$50.00,,,,,,,,"",0.0,,-20,deny,gift_card,50.00,,false,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/8D674116-DC0D-40FD-9A60-CE9EDAE494C4.jpg?v=1726455817,1,"",true,Planted Detroit Gift Card: Fresh Food Options,"Share the joy of fresh, locally grown produce! Purchase a Planted Detroit gift card for microgreens, salad kits, and edible flowers, delivered straight to their door.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+gift-card,,,,,,,,,$100.00,,,,,,,,"",0.0,,0,deny,gift_card,100.00,,false,false,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+gift-card,,,,,,,,,$250.00,,,,,,,,,0.0,,-1,deny,gift_card,250.00,,false,false,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+healthy-pack,Healthy Pack,"<p><strong>Be Healthy<br></strong>Pack your fridge with Nutrient-Packed Greens.  This bundle includes 2 salads, 2 baby greens mixes, and 2 microgreen mixes.  Get creative in the kitchen with your own combinations or mix up a salad for the whole family!</p>
+<p>Planted Detroit will pick your two ready-to-eat salads unless specified in the delivery instructions which salads you prefer.</p>
+<p><strong></strong><strong>Just a Dash of Microgreens<br></strong>Microgreens are loaded with nutrients and exploding with flavor!  Add some to your salad or use as garnish on steak, fish, tacos, or other meals you are preparing.  Pull the flavors of celery, carrots, peas, or parsley out with no prep whatsoever, just a scoop of microgreens will do the trick!</p>
+<ul></ul>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,Salad Packs,true,Title,Default Title,,,,,,,,,0.0,,-251,deny,manual,47.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofCopyofCopyofCopyofUntitled_2.png?v=1725802007,1,"",false,Healthy Pack: Microgreens & Salad Kit Bundle,"Stay nourished with our Healthy Pack: 2 salads, 2 baby greens, and 2 microgreens. Create fresh meals with extra nutrients from Detroit-grown greens.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Healthy Pack"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/healthy-pack""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Healthy Pack"",
+     ""description"": ""Pack your fridge with Nutrient-Packed Greens.  This bundle includes 2 salads, 2 baby greens mixes, and 2 microgreen mixes.  Get creative in the kitchen with your own combinations or mix up a salad for the whole family!"",
+     ""image"": [
+     ""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofCopyofUntitled_2_1000x1000.png?v=1725802007"",
+     ""https://planteddetroit.com/cdn/shop/files/IMG_0888_1000x1000.jpg?v=1725798880""
+     ],
+     ""sku"": ""Healthy_Pack"",
+     ""category"": ""Food"",
+     ""offers"": [
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""One-Time Purchase"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""47.00"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/healthy-pack"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""47.00"",
+        ""priceCurrency"": ""USD"",
+        ""unitText"": ""each""
+      }
+    },
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""Weekly Subscription"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""44.65"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/healthy-pack"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""44.65"",
+        ""priceCurrency"": ""USD"",
+        ""billingDuration"": ""P1W"",
+        ""unitText"": ""per week""
+      }
+    }
+  ],
+  ""isRelatedTo"": [
+        {
+          ""@type"": ""Product"",
+          ""name"": ""5 Variety Greens Mix - 3oz"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""8.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Garden Mix Microgreens"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""5.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""25 Count Edible Flower Mix"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""15.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Original Diced Grilled Chicken Breasts"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""2.50""
+          }
+        }
+      ]
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+healthy-pack,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/IMG_0888.jpg?v=1725798880,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+garden-mix-microgreens-addon,Garden Mix Microgreens (Add-on),"<p><span style=""font-family: -apple-system, BlinkMacSystemFont, 'San Francisco', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; font-size: 0.875rem;"">Elevate your salad or inspire your inner chef by adding microgreens packed with nutrients and flavor to your dish.  Although small, microgreens have an abundance of nutrient benefits. Grown indoors in Detroit, 365 days a year, with no pesticides or herbicides.  Size is 1 ounce, includes a variety of microgreens ideal for home cooking or additional flavor and nutrients in your salad.  </span></p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Microgreens,"add-on, BYOB Add-on",true,Title,Default Title,,,,,,,,MCG-GAR,0.0,,-744,deny,manual,5.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitleddesign_57.jpg?v=1746116304,1,"",false,Garden Mix Microgreens: Farm-Fresh Flavor,"Savor Detroit’s garden mix microgreens, ideal for salads, sandwiches, and garnishes. Locally grown, fresh, and full of flavor.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Garden Mix Microgreens"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Garden Mix Microgreens"",
+     ""description"": ""Elevate your salad or inspire your inner chef by adding microgreens packed with nutrients and flavor to your dish.  Although small, microgreens have an abundance of nutrient benefits. Grown indoors, 365 days a year, with no pesticides or herbicides.  Size is 1 ounce, includes a variety of microgreens ideal for home cooking or additional flavor and nutrients in your salad.  Grown in Detroit, packed by Balance Fresh."",
+     ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+    ""sku"": ""Garden_Mix_Microgreens"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""5.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/garden-mix-microgreens""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+blueberry-walnut-salad-bowl,Blueberry & Walnut Salad Bowl,"<p><strong>Fresh | Nutritious | Convenient</strong><br>Enjoy the fresh summer time air with the sweet flavors of dried blueberries and chopped walnuts, while the feta cheese absorbs the creamy white french dijon vinaigrette.<br></p>
+<p><strong>Delicious Salad Greens</strong><br><em>Frill | Kale | Pak Choi | Pea Shoots | Romaine</em><br>No Herbicides and Pesticides<br>Grown 365 Days Indoors <br>Uses Less Water than Outdoor Farming</p>
+<p><strong>Ingredient List</strong><br data-mce-fragment=""1""></p>
+<div class=""page"" title=""Page 1"">
+<div class=""section"">
+<div class=""layoutArea"">
+<div class=""column"">
+<p><span>Ingredients: WHITE FRENCH DIJON VINAIGRETTE [Non-GMO Expeller Pressed Sunflower Oil, Filtered Water, Dijon Mustard (Water, Mustard Seeds, Vinegar, Salt), White Wine Vinegar, Organic Sugar, Whole Grain Mustard (Water, Mustard Seeds, Vinegar, Salt), Sea Salt, Pasteurized Dried Egg Yolk, Cultured Dextrose, Yeast Extract, Non-GMO Corn Starch, Lemon Juice Concentrate, Onion Powder, Garlic Powder, Mustard Seeds, Lactic Acid, Black Pepper, White Pepper], 5 VARIETY GREENS MIX [Golden Frill, Red Russian Kale, Rubi Pak Choi, Grey Dwarf Pea, Parris Island Romaine], CRUMBLED FETA CHEESE [Pasteurized Milk, Cheese Cultures, Salt, Less Than 1% Enzymes, Contains: Milk, Anti-Caking Agent Powdered Cellulose, Potato Starch, Natamycin], WALNUT PIECES, DRIED BLUEBERRIES [Cultivated Blueberries, Cane Sugar, Sunflower Oil].</span></p>
+</div>
+</div>
+</div>
+</div>
+<p><strong>Allergen Information<br></strong>Egg, Milk, Tree Nuts (Walnuts)</p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,"Bundle Only, Salad Bowls",true,Title,Default Title,,,,,,,,SLD-BAW,0.0,,-3029,deny,manual,10.50,,true,false,,,,,0-94776-23713-5,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/1_74970e8c-b033-46b5-8e30-925b8daef851.png?v=1719772234,1,"",false,Blueberry Walnut Salad Bowl: Healthy & Ready-to-Eat,"Indulge in our fresh blueberry walnut salad bowl, featuring crisp microgreens, juicy fruits, and crunchy nuts. Delivered farm-to-table in Detroit.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""WebPage"",
+  ""name"": ""Planted Detroit"",
+  ""breadcrumb"": {
+    ""@type"": ""BreadcrumbList"",
+    ""itemListElement"": [
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 1,
+        ""name"": ""Home"",
+        ""item"": ""https://planteddetroit.com/""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 2,
+        ""name"": ""Menu"",
+        ""item"": ""https://planteddetroit.com/pages/our-menu""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Blueberry & Walnut Salad Bowl"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/blueberry-walnut-salad-bowl""
+      }
+    ]
+  },
+  ""mainEntity"": {
+    ""@type"": ""Product"",
+    ""name"": ""Blueberry & Walnut Salad Bowl"",
+    ""description"": ""Enjoy the fresh summer time air with the sweet flavors of dried blueberries and chopped walnuts, while the feta cheese absorbs the creamy white French Dijon vinaigrette."",
+    ""image"": [
+""https://planteddetroit.com/cdn/shop/files/1_74970e8c-b033-46b5-8e30-925b8daef851_1000x1000.png?v=1719772234"", ""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofUntitled_3_1000x1000.jpg?v=1720667358"", ""https://planteddetroit.com/cdn/shop/files/3_44d52990-6fad-49d6-9d91-feb4c2612193_1000x1000.png?v=1715613688"",
+      ""https://planteddetroit.com/cdn/shop/files/IMG_9362_-_Edited_1000x1000.jpg?v=1719772417"",
+      ""https://planteddetroit.com/cdn/shop/files/IMG_9352_-_Edited_2_1000x1000.jpg?v=1719772414"",
+      ""https://planteddetroit.com/cdn/shop/files/Untitled_design_31_1000x1000.png?v=1719772309""
+    ],
+    ""sku"": ""Blueberry_Walnut_Salad_Bowl"",
+    ""category"": ""Food"",
+    ""offers"": {
+      ""@type"": ""Offer"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""10.50"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/blueberry-walnut-salad-bowl""
+    },
+    ""isRelatedTo"": [
+      {
+        ""@type"": ""Product"",
+        ""name"": ""5 Variety Greens Mix - 3oz"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""8.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""Garden Mix Microgreens"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""5.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""25 Count Edible Flower Mix"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""15.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""Original Diced Grilled Chicken Breasts"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""2.50""
+        }
+      }
+    ]
+  }
+}
+</script>",,,"go NUTS, eat more salad!",,,,,,,,,,,,,,,,,,lb,,,true,,,active
+blueberry-walnut-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofCopyofCopyofUntitled_3.jpg?v=1720667358,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+blueberry-walnut-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/3_44d52990-6fad-49d6-9d91-feb4c2612193.png?v=1715613688,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+blueberry-walnut-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/IMG_9362_-_Edited.jpg?v=1719772417,4,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+blueberry-walnut-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/IMG_9352_-_Edited_2.jpg?v=1719772414,5,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+blueberry-walnut-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitled_design_31.png?v=1719772309,6,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+25-count-edible-flower-mix-addon,25 Count Edible Flower Mix (Add-on),"<p data-renderer-start-pos=""195"">Unleash culinary creativity with Planted Detroit’s edible flower mixes</p>
+<p data-renderer-start-pos=""280"">Elevate your culinary creations with our year-round edible flowers featuring a stunning selection of Viola, Borage, Snapdragon, Zinnias, Nasturtium, and Dianthus to name a few. Add vibrant colors to your dishes, desserts and drinks. Grown indoors, 365 days a year.<br>No herbicides or pesticides.</p>
+<p data-renderer-start-pos=""575"">Available in 25 count ($15) or 50 count ($25). If you are looking for specific varieties and/or colors please send us an email at<br><a class=""css-tgpl01"" data-renderer-mark=""true"" title=""mailto:hello@planteddetroit.com"" href=""mailto:hello@planteddetroit.com"" data-testid=""link-with-safety"">hello@planteddetroit.com</a></p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items","","add-on, BYOB Add-on",true,Title,Default Title,,,,,,,,"",0.0,,353,deny,manual,15.00,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitleddesign_44.jpg?v=1720670421,1,"",false,Edible Flower Mix: Enhance Meals with Farm Freshness,"Elevate your dishes with our 25-count edible flower mix, perfect for salads and ready-to-eat meals. Grown sustainably in Detroit’s premier vertical farm.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""25 Count Edible Flower Mix"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/25-count-edible-flower-mix""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""25 Count Edible Flower Mix"",
+     ""description"": ""Elevate your culinary creations with our year-round edible flowers featuring a stunning selection of Viola, Borage, Snapdragon, Zinnias, Nasturtium, and Dianthus to name a few. Add vibrant colors to your dishes, desserts and drinks. Grown indoors, 365 days a year. No herbicides or pesticides."",
+     ""image"": [
+     ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+     ""https://planteddetroit.com/cdn/shop/files/image1_4_1000x1000.jpg?v=1720670427"",
+     ""https://planteddetroit.com/cdn/shop/files/image0_4_1000x1000.jpg?v=1720670427"",
+     ""https://planteddetroit.com/cdn/shop/files/image2_2_1000x1000.jpg?v=1720670423""
+     ],
+    ""sku"": ""25_Count_Edible_Flower_mix"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""15.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/25-count-edible-flower-mix25_Count_Edible_Flower_mix""
+  }
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+25-count-edible-flower-mix-addon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/image1_4.jpg?v=1720670427,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+25-count-edible-flower-mix-addon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/image0_4.jpg?v=1720670427,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+25-count-edible-flower-mix-addon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/image2_2.jpg?v=1720670423,4,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+5-variety-greens-mix-addon,5 Variety Greens Mix - 3oz (Add-on),"<p><strong>Fresh | Nutritious | Convenient</strong><br>Enjoy the same nutrient-dense baby greens used in our salad bowls to create your own salad.  Get creative with your favorite dressings and toppings!  No pesticides or herbicides and grown in a farm with the highest standard for food safety, so open and enjoy.<br></p>
+<p><strong>Delicious Salad Greens</strong><br><em>Frill | Kale | Pak Choi | Pea Shoots | Romaine</em><br>No Herbicides and Pesticides<br>Grown 365 Days Indoors <br>Uses Less Water than Outdoor Farming</p>
+<p><strong>Ingredients &amp; More</strong><br>Scarlet and Golden Frills, Kale, Rubi Pak Choi, Parris Island Romaine, and Pea Shoots</p>
+<p><strong>Allergen Information:<br></strong>None</p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Greens,"add-on, BYOB Add-on",true,Title,Default Title,,,,,,,,,85.048569375,,-1161,deny,manual,8.00,,true,false,,,,,8-50028-88711-0,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/JustTheGreens_2_1000x1000_764a7bb8-5093-424b-8172-449b571243f7.webp?v=1740168182,1,"",false,Farm-Fresh 5 Variety Greens Mix in Detroit | Planted Detroit,"Add ultra-fresh greens to your meals with this 5-variety mix grown indoors in Detroit. A crisp, nutrient-rich add-on available across Metro Detroit.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""5 Variety Greens Mix - 3oz"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/5-variety-greens-mix""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""5 Variety Greens Mix - 3oz"",
+     ""description"": ""Enjoy the same nutrient-dense baby greens used in our salad bowls to create your own salad.  Get creative with your favorite dressings and toppings!  No pesticides or herbicides and grown in a farm with the highest standard for food safety, so open and enjoy."",
+     ""image"": [
+""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",   ""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofUntitled_2_1000x1000.jpg?v=1720665095"",
+     ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_43_1000x1000.jpg?v=1720665224""
+     ],
+    ""sku"": ""5_Variet_ Greens_Mix _ 3oz"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""8.00"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/5-variety-greens-mix""
+  }
+}
+]
+}
+</script>",,,Greens so Fresh you'll Freak,,,,,,,,,,,,,,,,,,oz,,,true,,,active
+5-variety-greens-mix-addon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofCopyofCopyofUntitled_2.jpg?v=1720665095,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+5-variety-greens-mix-addon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitleddesign_43.jpg?v=1720665224,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+build-your-own-salad-bundle,Build Your Own Salad Bundle,"<p><strong>Fresh | Nutritious | Convenient<br></strong>Setup your own custom bundle of Planted Salads for weekly delivery on Wednesdays so you take the work out of eating healthy!</p>
+<p><strong></strong><strong>How do salads last a week?<br></strong>Well, I'm glad you asked because our salads last 14 days.  When you grow in a controlled environment with low bacteria levels, salad greens do not break down.  It's science.  It's one of the many reasons why we grow food indoors at Planted Detroit and are proud to serve you the highest quality greens!</p>
+<ul></ul>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Custom Bundle,Bundle Only,true,Number of Bowls,5,,,,,,,,"",0.0,shopify,8070,deny,manual,52.50,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofCopyofUntitled_2.jpg?v=1720662518,1,"",false,Custom Meal Bundles in Detroit | Build Your Own Salad ,"Build your own fresh salad bundle with Detroit grown greens. Choose your salads, flexible cadence, and enjoy convenient weekly meals in Metro Detroit.",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+build-your-own-salad-bundle,,,,,,,,,6,,,,,,,,"",0.0,shopify,593,deny,manual,63.00,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofCopyofUntitled_1_26b24867-86e3-4007-bd1a-2fbe6a920e82.jpg?v=1720660079,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,7,,,,,,,,"",0.0,shopify,854,deny,manual,73.50,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofUntitled_2.jpg?v=1720583045,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,8,,,,,,,,"",0.0,shopify,775,deny,manual,84.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,9,,,,,,,,"",0.0,shopify,977,deny,manual,94.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,10,,,,,,,,"",0.0,shopify,527,deny,manual,105.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,11,,,,,,,,"",0.0,shopify,981,deny,manual,115.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,12,,,,,,,,"",0.0,shopify,967,deny,manual,126.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,13,,,,,,,,"",0.0,shopify,997,deny,manual,136.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,14,,,,,,,,"",0.0,shopify,983,deny,manual,147.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,15,,,,,,,,"",0.0,shopify,990,deny,manual,157.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,16,,,,,,,,"",0.0,shopify,999,deny,manual,168.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,17,,,,,,,,"",0.0,shopify,1000,deny,manual,178.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,18,,,,,,,,"",0.0,shopify,1000,deny,manual,189.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,19,,,,,,,,"",0.0,shopify,1000,deny,manual,199.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,20,,,,,,,,"",0.0,shopify,985,deny,manual,210.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,21,,,,,,,,"",0.0,shopify,1000,deny,manual,220.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,22,,,,,,,,"",0.0,shopify,998,deny,manual,231.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,23,,,,,,,,"",0.0,shopify,1000,deny,manual,241.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,24,,,,,,,,"",0.0,shopify,1000,deny,manual,252.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,25,,,,,,,,"",0.0,shopify,1000,deny,manual,262.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,26,,,,,,,,"",0.0,shopify,1000,deny,manual,273.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,27,,,,,,,,"",0.0,shopify,1000,deny,manual,283.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,28,,,,,,,,"",0.0,shopify,1000,deny,manual,294.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,29,,,,,,,,"",0.0,shopify,1000,deny,manual,304.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,30,,,,,,,,"",0.0,shopify,999,deny,manual,315.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,31,,,,,,,,"",0.0,shopify,1000,deny,manual,325.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,32,,,,,,,,"",0.0,shopify,1000,deny,manual,336.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,33,,,,,,,,"",0.0,shopify,1000,deny,manual,346.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,34,,,,,,,,"",0.0,shopify,1000,deny,manual,357.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,35,,,,,,,,"",0.0,shopify,1000,deny,manual,367.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,36,,,,,,,,"",0.0,shopify,1000,deny,manual,378.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,37,,,,,,,,"",0.0,shopify,1000,deny,manual,388.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,38,,,,,,,,"",0.0,shopify,1000,deny,manual,399.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,39,,,,,,,,"",0.0,shopify,1000,deny,manual,409.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,40,,,,,,,,"",0.0,shopify,999,deny,manual,420.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,41,,,,,,,,"",0.0,shopify,1000,deny,manual,430.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,42,,,,,,,,"",0.0,shopify,1000,deny,manual,441.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,43,,,,,,,,"",0.0,shopify,1000,deny,manual,451.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,44,,,,,,,,"",0.0,shopify,999,deny,manual,462.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,45,,,,,,,,"",0.0,shopify,1000,deny,manual,472.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,46,,,,,,,,"",0.0,shopify,1000,deny,manual,483.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,47,,,,,,,,"",0.0,shopify,1000,deny,manual,493.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,48,,,,,,,,"",0.0,shopify,1000,deny,manual,504.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,49,,,,,,,,"",0.0,shopify,1000,deny,manual,514.50,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+build-your-own-salad-bundle,,,,,,,,,50,,,,,,,,"",0.0,shopify,993,deny,manual,525.00,,true,true,,,,,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,lb,,,,,,
+20-salad-party-pack,20 Salad Party Pack,"<p><strong>Party like its 2024<br></strong>Throwing a party, buying lunch for the office, or have a big family, let the 20 Salad Party Pack impress everyone with a variety of flavors!  Includes four of each of our fresh and nutritious Fab 5 Salads.</p>
+<p><strong></strong><strong>How do salads last a week?<br></strong>Well, I'm glad you asked because our salads last between 10 &amp; 14 days.  When you grow in a controlled environment with low bacteria levels, salad greens do not break down.  It's science.  It's one of the many reasons why we grow food indoors at Planted Detroit and are proud to serve you the highest quality greens!</p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items > Prepared Foods > Prepared Meals & Entrées",Lunch Salads,Salad Packs,true,Title,Default Title,,,,,,,,,0.0,,-126,deny,manual,210.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/20_Salads_b05dacb7-8a9e-4d90-ac95-144084e11665.png?v=1772823184,1,"",false,Fresh 20-Salad Party Pack for Events | Planted Detroit,"Host gatherings or feed your team with 20 fresh, ready-to-eat salads made from Detroit-grown greens. A party-ready bundle available across Metro Detroit.",499988,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""20 Salad Party Pack"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/20-salad-party-pack""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""20 Salad Party Pack"",
+     ""description"": ""Throwing a party, buying lunch for the office, or have a big family, let the 20 Salad Party Pack impress everyone with a variety of flavors!  Includes four of each of our fresh and nutritious Fab 5 Salads."",
+     ""image"": [
+    ""https://planteddetroit.com/cdn/shop/files/20_1_1000x1000.webp?v=1734622916"",
+""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofCopyofCopyofUntitled_1000x1000.png?v=1734622916"",
+""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofUntitled_1_1000x1000.jpg?v=1734622916""
+    ],
+    ""sku"": ""20_Salad_Party_Pack"",
+    ""category"": ""Food"",
+    ""offers"": [
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""One-Time Purchase"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""47.00"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/20-salad-party-pack"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""210.00"",
+        ""priceCurrency"": ""USD"",
+        ""unitText"": ""each""
+      }
+    },
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""Weekly Subscription"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""199.50"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/20-salad-party-pack"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""44.65"",
+        ""priceCurrency"": ""USD"",
+        ""billingDuration"": ""P1W"",
+        ""unitText"": ""per week""
+      }
+    }
+  ],
+  ""isRelatedTo"": [
+        {
+          ""@type"": ""Product"",
+          ""name"": ""5 Variety Greens Mix - 3oz"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""8.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Garden Mix Microgreens"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""5.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""25 Count Edible Flower Mix"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""15.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Original Diced Grilled Chicken Breasts"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""2.50""
+          }
+        }
+      ]
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+20-salad-party-pack,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofCopyofCopyofUntitled_1.jpg?v=1772823184,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+20-salad-party-pack,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/CopyofCopyofCopyofCopyofCopyofUntitled.png?v=1772823184,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+10-salad-bundle,10 Salad Bundle,"<p><strong>Salads for the Family<br></strong>Parenting can be exhausting, but eating healthy doesn't need to be.  Packing lunch for the kids or treating yourself to a nutritious salad meal is now EASY.  Set the 10 Salad Sampler for weekly delivery on Wednesdays so you can fill your fridge with healthy and convenient Planted Salads!  Includes two of each of our fresh and nutritious Fab 5 Salads.</p>
+<p><strong></strong><strong>How do salads last a week?<br></strong>Well, I'm glad you asked because our salads last between 10 &amp; 14 days.  When you grow in a controlled environment with low bacteria levels, salad greens do not break down.  It's science.  It's one of the many reasons why we grow food indoors at Planted Detroit and are proud to serve you the highest quality greens!</p>
+<ul></ul>
+<ul></ul>",Planted Detroit,"Food, Beverages & Tobacco > Food Items > Prepared Foods > Prepared Meals & Entrées",Lunch Salads,Salad Packs,true,Title,Default Title,,,,,,,,,0.0,,-361,deny,manual,105.00,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/10_Salads_a59f9d0c-99e1-4013-9313-734ae61b39f1.png?v=1772822601,1,"",false,Detroit-Grown Salads by Planted Detroit | Fresh 10-Salad Bundle,"Stock your fridge with 10 fresh, ready-to-eat salads made from Detroit-grown greens. A convenient family-friendly bundle available across Metro Detroit.",499988,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""10 Salad Bundle"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/10-salad-bundle""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""10 Salad Bundle"",
+     ""description"": ""Parenting can be exhausting, but eating healthy doesn't need to be.  Packing lunch for the kids or treating yourself to a nutritious salad meal is now EASY.  Set the 10 Salad Sampler for weekly delivery on Wednesdays so you can fill your fridge with healthy and convenient Planted Salads!  Includes two of each of our fresh and nutritious Fab 5 Salads."",
+     ""image"": [
+    ""https://planteddetroit.com/cdn/shop/files/20_1_1000x1000.webp?v=1734622916"",
+""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofCopyofUntitled_1_1000x1000.png?v=1734622893"",
+    ""https://planteddetroit.com/cdn/shop/files/2_1000x1000.jpg?v=1734622893""
+    ],
+    ""sku"": ""10_Salad_Bundle"",
+    ""category"": ""Food"",
+    ""offers"": [
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""One-Time Purchase"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""47.00"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""hhttps://planteddetroit.com/collections/salad-bowls/products/10-salad-bundle"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""105.00"",
+        ""priceCurrency"": ""USD"",
+        ""unitText"": ""each""
+      }
+    },
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""Weekly Subscription"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""99.75"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/10-salad-bundle"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""44.65"",
+        ""priceCurrency"": ""USD"",
+        ""billingDuration"": ""P1W"",
+        ""unitText"": ""per week""
+      }
+    }
+  ],
+  ""isRelatedTo"": [
+        {
+          ""@type"": ""Product"",
+          ""name"": ""5 Variety Greens Mix - 3oz"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""8.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Garden Mix Microgreens"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""5.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""25 Count Edible Flower Mix"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""15.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Original Diced Grilled Chicken Breasts"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""2.50""
+          }
+        }
+      ]
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+5-salad-sampler-bundle,5 Salad Sampler,"<p><strong>Lunch for the Work Week<br></strong>Tired of buying lunch at work, set the 5 Salad Sampler for weekly delivery on Wednesdays so your taste buds can tap dance every day of the work week!  Includes one of each of our fresh and nutritious Fab 5 Salads.</p>
+<p><strong>How do salads last a week?<br></strong>Well, I'm glad you asked because our salads last between 10 &amp; 14 days.  When you grow in a controlled environment with low bacteria levels, salad greens do not break down.  It's science.  It's one of the many reasons why we grow food indoors at Planted Detroit and are proud to serve you the highest quality greens!</p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,"Out of Stock, Salad Packs",true,Title,Default Title,,,,,,,,,0.0,,-2616,deny,manual,52.50,,true,false,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/5_Salads_e30c6207-6e67-486d-a81f-0d6bd57dac7d.png?v=1772822532,1,"",false,Salad Bundle Delivery in Metro Detroit | 5 Fresh Salads,"Simplify your workweek with five fresh, ready-to-eat salads made from Detroit-grown greens. A convenient sampler available across Metro Detroit.",,,,,,,,,,,,,Testing Desc,Testing title,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""5 Salad Sampler"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/5-salad-sampler-bundle""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""5 Salad Sampler"",
+     ""description"": ""Tired of buying lunch at work, set the 5 Salad Sampler for weekly delivery on Wednesdays so your taste buds can tap dance every day of the work week!  Includes one of each of our fresh and nutritious Fab 5 Salads."",
+     ""image"": [
+    ""https://planteddetroit.com/cdn/shop/files/20_1_1000x1000.webp?v=1734622916"",
+    ""https://planteddetroit.com/cdn/shop/files/CopyofCopyofCopyofUntitled_1_1000x1000.png?v=1734622836"",
+""https://planteddetroit.com/cdn/shop/files/CopyofCopyofUntitled_2_f620b9f0-1ce8-44d6-a817-af04458a815c_1000x1000.jpg?v=1734622836""
+    ],
+    ""sku"": ""5_Salad_Sampler"",
+    ""category"": ""Food"",
+    ""offers"": [
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""One-Time Purchase"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""47.00"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/5-salad-sampler-bundle"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""52.50"",
+        ""priceCurrency"": ""USD"",
+        ""unitText"": ""each""
+      }
+    },
+    {
+      ""@type"": ""Offer"",
+      ""name"": ""Weekly Subscription"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""49.88"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/5-salad-sampler-bundle"",
+      ""priceSpecification"": {
+        ""@type"": ""UnitPriceSpecification"",
+        ""price"": ""44.65"",
+        ""priceCurrency"": ""USD"",
+        ""billingDuration"": ""P1W"",
+        ""unitText"": ""per week""
+      }
+    }
+  ],
+  ""isRelatedTo"": [
+        {
+          ""@type"": ""Product"",
+          ""name"": ""5 Variety Greens Mix - 3oz"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""8.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Garden Mix Microgreens"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""5.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""25 Count Edible Flower Mix"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""15.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Original Diced Grilled Chicken Breasts"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""2.50""
+          }
+        }
+      ]
+}
+]
+}
+</script>",,,,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+pearled-couscous-salad-bowl,Pearled Couscous Salad Bowl,"<p><strong>Fresh | Nutritious | Convenient</strong><br>Transport your taste buds with an enjoyable mealtime masterpiece that blends the fresh flavors of the Mediterranean for a truly satisfying experience.<br></p>
+<p><strong>Delicious Salad Greens</strong><br><em>Frill | Kale | Pak Choi | Pea Shoots | Romaine</em> <br>No Herbicides and Pesticides<br>Grown 365 Days Indoors <br>Uses Less Water than Outdoor Farming</p>
+<p><strong>Ingredients &amp; More</strong><br>BARCELONA VINAIGRETTE SALAD DRESSING [Organic Sunflower Oil, Organic Apple Cider Vinegar, Organic Extra Virgin Olive Oil, Filtered Water, Garlic, Sea Salt, Black Pepper, Lemon Juice Concentrate], COUSCOUS WITH FETA &amp; MINT [Cooked Tricolor Couscous (Couscous [Wheat Flour, Spinach Powder, Tomato Powder, Natural Color]), Expeller Pressed Canola Oil, Green Onions, Spices, Lemon Juice, Feta Cheese ([Pasteurized Milk, Cheese Cultures, Salt, Enzymes], Powdered Cellulose [To Prevent Caking], Natamyacin [To Protect Flavor]), Contains Less Than 2% Of Spearmint, Salt, Extra Virgin Olive Oil With Lemon Oil], 5 VARIETY GREENS MIX [Golden Frill, Red Russian Kale, Rubi Pak Choi, Grey Dwarf Pea, Parris Island Romaine], CRUMBLED FETA CHEESE [Pasteurized Milk, Cheese Cultures, Salt, Less Than 1% Enzymes, Contains: Milk Anti-Caking Agent Powdered Cellulose, Potato Starch, Natamycin], ROASTED/SALTED PEPITAS [Pumpkin Seeds Roasted In Vegetable Oil (Peanut, Cottonseed, Sunflower Seed And/Or Canola), Salt</p>
+<p><strong>Allergen Information:<br></strong>Contains: Milk, Wheat</p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,"Bundle Only, Salad Bowls, Wholesale",true,Title,Default Title,,,,,,,,,0.0,,-7141,deny,manual,10.50,,true,false,,,,,0-94776-23443-1,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/PearledCouscousPDP_2.png?v=1703290570,1,"",false,Salad Bowl with Mediterranean Flavors | Pearled Couscous,"Enjoy a fresh pearled couscous salad made with Detroit-grown greens, feta, and herbs. A flavorful, ready-to-eat meal available across Metro Detroit.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""Webpage"",
+  ""breadcrumb"": { 
+         ""@type"": ""BreadcrumbList"", 
+         ""itemListElement"": [ 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 1, ""name"": ""Home"", 
+         ""item"": ""https://planteddetroit.com/""
+         }, 
+         { 
+         ""@type"": ""ListItem"", 
+         ""position"": 2, ""name"": ""Menu"", 
+         ""item"": ""https://planteddetroit.com/pages/our-menu""
+         },
+         {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Pearled Couscous Salad Bowl"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/pearled-couscous-salad-bowl""
+      }
+       ]
+     },
+     ""mainEntity"": [
+     {
+     ""@context"": ""https://schema.org"",
+     ""@type"": ""Product"",
+     ""name"": ""Pearled Couscous Salad Bowl"",
+     ""description"": ""Transport your taste buds with an enjoyable mealtime masterpiece that blends the fresh flavors of the Mediterranean for a truly satisfying experience."",
+     ""image"": [
+    ""https://planteddetroit.com/cdn/shop/files/PearledCouscousPDP_2_1000x1000.png?v=1703290570"",
+""https://planteddetroit.com/cdn/shop/files/2_52c0f86c-f2d2-474d-b95f-b5017451f034_1000x1000.png?v=1703290570"",
+""https://planteddetroit.com/cdn/shop/files/3_c257487b-86ea-4554-a9a0-38988bc98578_1000x1000.png?v=1703290570"",
+""https://planteddetroit.com/cdn/shop/files/PearledCouscousSaladBowls1_1000x1000.jpg?v=1703290570"",
+""https://planteddetroit.com/cdn/shop/files/9BF914AB-1AEC-4F87-AA14-8F5F28AC6D11_1000x1000.png?v=1703290570""
+  ],
+    ""sku"": ""Pearled_Couscous_Salad_Bowl"",
+    ""category"": ""Food"",
+    ""offers"": {
+    ""@type"": ""Offer"",
+    ""priceCurrency"": ""USD"",
+    ""price"": ""10.50"",
+    ""availability"": ""https://schema.org/InStock"",
+    ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/pearled-couscous-salad-bowl""
+  },
+  ""isRelatedTo"": [
+        {
+          ""@type"": ""Product"",
+          ""name"": ""5 Variety Greens Mix - 3oz"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""8.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Garden Mix Microgreens"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""5.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""25 Count Edible Flower Mix"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""15.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Original Diced Grilled Chicken Breasts"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""2.50""
+          }
+        }
+      ]
+}
+]
+}
+</script>",,,sure to FRILL you up!,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+pearled-couscous-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/2_52c0f86c-f2d2-474d-b95f-b5017451f034.png?v=1703290570,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pearled-couscous-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/3_c257487b-86ea-4554-a9a0-38988bc98578.png?v=1703290570,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pearled-couscous-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/PearledCouscousSaladBowls1.jpg?v=1703290570,4,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+pearled-couscous-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/9BF914AB-1AEC-4F87-AA14-8F5F28AC6D11.png?v=1703290570,5,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sweet-savory-salad-bowl,Sweet & Savory Salad Bowl,"<div class=""shogun-root"" data-shogun-id=""67bafb1a02f505e8751bdb72"" data-shogun-site-id=""aed3105b-d2fd-45d8-8607-90355fc5b5c7"" data-shogun-page-id=""67bafb1a02f505e8751bdb72"" data-shogun-page-version-id=""67bafb1a02f505e8751bdb73"" data-shogun-platform-type=""shopify"" data-shogun-variant-id=""67bafb1a02f505e8751bdb74"" data-shogun-page-type=""product"" data-shogun-power-up-type="""" data-shogun-power-up-id="""" data-region=""main""> <div id=""s-49a2de0e-cafa-445e-b11f-af6ffe3a670c"" class=""shg-c ""> <p><strong>Fresh | Nutritious | Convenient</strong><br>Experience the enticing flavors of new American cuisine in a salad that mixes fresh and distinct elements perfect for any meal of the day.<br></p>
+<p><strong>Delicious Salad Greens</strong><br><em>Frill | Kale | Pak Choi | Pea Shoots | Romaine</em><br>No Herbicides and Pesticides<br>Grown 365 Days Indoors <br>Uses Less Water than Outdoor Farming</p>
+<p><strong>Ingredient List</strong><br>MEXICAN GODDESS SALAD DRESSING [Organic Sunflower Oil, Filtered Water, Cotija Cheese (Pasteurized Cow's Milk, Cheese Culture, Salt, Enzymes), Organic White Vinegar, Pasteurized Egg Yolk, Organic Sugar, Garlic, Pumpkin Seeds, Sea Salt, Dried Green Bell Pepper, Cultured Dextrose, Green Tea, Dried Garlic, Lactic Acid, Cilantro, Black Pepper, Xanthan Gum], DRIED CRANBERRIES [Cranberries, Sugar, Sunflower Oil], 5 VARIETY GREENS MIX [Golden Frill, Red Russian Kale, Rubi Pak Choi, Grey Dwarf Pea, Parris Island Romaine], CRUMBLED FETA CHEESE [Pasteurized Milk, Cheese Cultures, Salt, Less Than 1% Enzymes, Contains: Milk Anti-Caking Agent Powdered Cellulose, Potato Starch, Natamycin], ROASTED/SALTED CHICKPEAS [Chickpeas, High Oleic Oil (Contains One Or More Of The Following: NGMO Canola, Sunflower, And/Or Safflower Oil), And Sea Salt<br></p>
+<p><strong>Allergen Information</strong><br>Contains: Eggs, Milk</p> </div> </div>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,"Bundle Only, Out of Stock, Salad Bowls, Wholesale",true,Title,Default Title,,,,,,,,,0.0,,-8421,deny,manual,10.50,,true,false,,,,,0-94776-23441-7,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Sweet_SavoryPDP_7.png?v=1740168203,1,"",false,Sweet & Savory Bowl | Salad Delivery in Metro Detroit ,"Savor a sweet and savory salad made with Detroit-grown greens, feta, cranberries, and chickpeas. A fresh, ready-to-eat bowl available across Metro Detroit.",,,,,,,,,,,,detroit-salad-delivery-sweet-savory-salad-bowl; healthy-lunch-in-detroit-ready-when-you-are; why-detroit-loves-our-greens,"Sweet & Savory Salad Bowl Category: Fresh Ready to Eat Salad Bowl Cuisine Style: New American Inspired Primary Greens: Golden Frill, Red Russian Kale, Rubi Pak Choi, Grey Dwarf Pea Shoots, Parris Island Romaine Toppings: Dried Cranberries, Crumbled Feta Cheese, Roasted and Salted Chickpeas Dressing: Mexican Goddess Dressing made with sunflower oil, cotija cheese, egg yolk, garlic, pumpkin seeds, and herbs Flavor Profile: Sweet and savory with tangy feta, chewy cranberries, and crunchy chickpeas Texture: Crisp leafy greens with creamy, crunchy, and chewy elements Calories: Fresh whole ingredient based meal option Farming Method: Grown indoors 365 days a year Pesticide Policy: No herbicides or pesticides Water Efficiency: Uses less water than traditional outdoor farming Preparation: Fully assembled and ready to eat Diet Type: Vegetarian friendly Allergen Information: Contains eggs and milk Bundle Options: Available in 5, 10, or 20 salad bundles Subscription Option: Subscribe and save on 5 or more salads with flexible swaps Delivery Area: Detroit Metro Area Available In: Detroit, Warren, Dearborn, Royal Oak, Southfield, Ferndale, Berkley, Hamtramck, Oak Park, Hazel Park, Highland Park Occasion: Ideal for healthy lunch, convenient dinner, meal prep, or office catering Freshness: Locally grown and harvested for peak freshness Sustainability Focus: Indoor vertical farming with controlled environment agriculture Convenience: One time purchase or recurring delivery Seasonality: Available year round Target Audience: Health conscious residents across Metro Detroit seeking fresh, convenient meals","Sweet & Savory Salad Bowl – Indoor-Grown Detroit Greens with Feta, Chickpeas, and Mexican Goddess Dressing | Delivered Across Metro Detroit",do-you-offer-salad-delivery-in-detroit-for-this-bowl; whats-in-the-sweet-savory-salad-bowl; is-this-salad-gluten-free-or-vegetarian; can-i-add-protein-or-extras; how-should-i-store-it-and-how-long-will-it-stay-fresh; where-are-your-greens-grown,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""WebPage"",
+  ""name"": ""Planted Detroit"",
+  ""breadcrumb"": {
+    ""@type"": ""BreadcrumbList"",
+    ""itemListElement"": [
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 1,
+        ""name"": ""Home"",
+        ""item"": ""https://planteddetroit.com/""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 2,
+        ""name"": ""Menu"",
+        ""item"": ""https://planteddetroit.com/pages/our-menu""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Sweet & Savory Salad Bowl"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/sweet-savory-salad-bowl""
+      }
+    ]
+  },
+  ""mainEntity"": [
+    {
+      ""@type"": ""Product"",
+      ""name"": ""Sweet & Savory Salad Bowl"",
+      ""description"": ""Experience the enticing flavors of new American cuisine in a salad that mixes fresh and distinct elements perfect for any meal of the day."",
+      ""image"": [
+        ""https://planteddetroit.com/cdn/shop/files/Sweet_SavoryPDP_7_1000x1000.png?v=1703047557"",
+        ""https://planteddetroit.com/cdn/shop/files/Yourparagraphtext_3_1000x1000.png?v=1703047557"",
+        ""https://planteddetroit.com/cdn/shop/files/Yourparagraphtext_4_1000x1000.png?v=1703047557"",
+      ""https://planteddetroit.com/cdn/shop/files/SweetandSavorySaladBowl1_1000x1000.jpg?v=1703596208"",
+        ""https://planteddetroit.com/cdn/shop/files/1_1000x1000.png?v=1703596208"",
+""https://planteddetroit.com/cdn/shop/files/E110989B-D5AB-40F0-B430-0744ADE706E8_1000x1000.png?v=1703047557""
+      ],
+      ""sku"": ""Sweet_Savory_Salad_Bowl"",
+      ""category"": ""Food"",
+      ""offers"": {
+        ""@type"": ""Offer"",
+        ""priceCurrency"": ""USD"",
+        ""price"": ""10.50"",
+        ""availability"": ""https://schema.org/InStock"",
+        ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/sweet-savory-salad-bowl""
+      },
+      ""isRelatedTo"": [
+        {
+          ""@type"": ""Product"",
+          ""name"": ""5 Variety Greens Mix - 3oz"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""8.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Garden Mix Microgreens"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""5.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""25 Count Edible Flower Mix"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""15.00""
+          }
+        },
+        {
+          ""@type"": ""Product"",
+          ""name"": ""Original Diced Grilled Chicken Breasts"",
+          ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+          ""offers"": {
+            ""@type"": ""Offer"",
+            ""priceCurrency"": ""USD"",
+            ""price"": ""2.50""
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>",,,"ROMAINE calm, feta is here!",,,,,,,,,,,,,,,,,,lb,,,true,,,active
+sweet-savory-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Yourparagraphtext_3.png?v=1740168203,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sweet-savory-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Yourparagraphtext_4.png?v=1740168203,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sweet-savory-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/SweetandSavorySaladBowl1.jpg?v=1740168203,4,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sweet-savory-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/1.png?v=1740168203,5,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+sweet-savory-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/E110989B-D5AB-40F0-B430-0744ADE706E8.png?v=1740168203,6,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-fusion-salad-bowl,Protein Fusion Salad Bowl,"<p><strong>Fresh | Nutritious | Convenient</strong><br>Elevate your mealtime with protein-packed ingredients, omega-3 enhanced dressing and nutritious greens to satisfy your cravings and fuel your day.<br></p>
+<p><strong>Delicious Salad Greens</strong><br><em>Frill | Kale | Pak Choi | Pea Shoots | Romaine</em><br>No Herbicides and Pesticides<br>Grown 365 Days Indoors <br>Uses Less Water than Outdoor Farming</p>
+<p><strong>Ingredient List</strong><br data-mce-fragment=""1"">BALSAMIC VINAIGRETTE WITH OMEGA 3 [Non-GMO Expeller Pressed Canola Oil, Balsamic Vinegar (Wine Vinegar, Concentrated Grape Must, Cooked Grape Must), Red Wine Vinegar, Filtered Water, Non-GMO Soy Sauce (Water, Non-GMO Soybeans, Wheat, Salt, Organic Alcohol), Mustard (Water, Organic Distilled Vinegar, Mustard Seed, Salt, Dehydrate Horseradish, Turmeric, Natural Flavor), Organic Honey, Organic Sugar, Garlic, Menhaden Oil (Tocopherols), Black Pepper, Sea Salt, Xanthan Gum], 5 VARIETY GREENS MIX [Golden Frill, Red Russian Kale, Rubi Pak Choi, Grey Dwarf Pea, Parris Island Romaine], DICED MOZZARELLA &amp; PROVOLONE [Low-Moisture Part-Skim Mozzarella Cheese (Cultured Pasteurized Part-Skim Milk, Salt And Enzymes), Provolone Cheese (Cultured Pasteurized Milk, Salt And Enzymes), Powdered Cellulose (Anti-Caking Agent) And Natamycin (A Natural Mold Inhibitor)], ROASTED/SALTED CHICKPEAS [Chickpeas, High Oleic Oil (Contains One Or More Of The Following: NGMO Canola, Sunflower, And/Or Safflower Oil), And Sea Salt, ROASTED/SALTED PEPITAS [Pumpkin Seeds Roasted In Vegetable Oil (Peanut, Cottonseed, Sunflower Seed And/Or Canola), Salt<br></p>
+<p><strong>Allergen Information</strong><br>Contains: Soy, Milk, Wheat</p>",Planted Detroit,"Food, Beverages & Tobacco > Food Items",Lunch Salads,"Bundle Only, Salad Bowls, Wholesale",true,Title,Default Title,,,,,,,,,0.0,,-4512,deny,manual,10.50,,true,false,,,,,0-94776-23439-4,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/1_a44aa779-f224-4035-8f47-3f3ea61400f7.png?v=1736000706,1,"",false,Protein Salad Bowl in Detroit | High-Protein Fresh Meals,"Discover fresh, locally grown salads made in Detroit’s indoor vertical farm. Shop salad bundles, subscribe & enjoy easy, healthy meals across Metro Detroit.",,,,,,,,,,,,,,,,"<script type=""application/ld+json"">
+{
+  ""@context"": ""https://schema.org"",
+  ""@type"": ""WebPage"",
+  ""name"": ""Planted Detroit"",
+  ""breadcrumb"": {
+    ""@type"": ""BreadcrumbList"",
+    ""itemListElement"": [
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 1,
+        ""name"": ""Home"",
+        ""item"": ""https://planteddetroit.com/""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 2,
+        ""name"": ""Menu"",
+        ""item"": ""https://planteddetroit.com/pages/our-menu""
+      },
+      {
+        ""@type"": ""ListItem"",
+        ""position"": 3,
+        ""name"": ""Protein Fusion Salad Bowl"",
+        ""item"": ""https://planteddetroit.com/collections/salad-bowls/products/protein-fusion-salad-bowl""
+      }
+    ]
+  },
+  ""mainEntity"": {
+    ""@type"": ""Product"",
+    ""name"": ""Protein Fusion Salad Bowl"",
+    ""description"": ""Elevate your mealtime with protein-packed ingredients, omega-3 enhanced dressing and nutritious greens to satisfy your cravings and fuel your day."",
+    ""image"": [
+      ""https://planteddetroit.com/cdn/shop/files/1_a44aa779-f224-4035-8f47-3f3ea61400f7_1000x1000.png?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/2_bc27df53-a363-4306-a8ca-8f9a9968d75c_1000x1000.png?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/3_8e6236e2-efc7-403f-b6c3-2affe2351b81_1000x1000.png?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/ProteinFusionwithFlowers_1000x1000.heic?v=1736000706"",
+      ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_2_1000x1000.png?v=1736000706""
+    ],
+    ""sku"": ""Protein_Fusion_Salad_Bowl"",
+    ""category"": ""Food"",
+    ""offers"": {
+      ""@type"": ""Offer"",
+      ""priceCurrency"": ""USD"",
+      ""price"": ""10.50"",
+      ""availability"": ""https://schema.org/InStock"",
+      ""url"": ""https://planteddetroit.com/collections/salad-bowls/products/protein-fusion-salad-bowl""
+    },
+    ""isRelatedTo"": [
+      {
+        ""@type"": ""Product"",
+        ""name"": ""5 Variety Greens Mix - 3oz"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/JustTheGreens_2_1000x1000.jpg?v=1720665576"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""8.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""Garden Mix Microgreens"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_57_1000x1000.jpg?v=1724296240"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""5.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""25 Count Edible Flower Mix"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/Untitleddesign_44_1000x1000.jpg?v=1720670421"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""15.00""
+        }
+      },
+      {
+        ""@type"": ""Product"",
+        ""name"": ""Original Diced Grilled Chicken Breasts"",
+        ""image"": ""https://planteddetroit.com/cdn/shop/files/image_13_1_1000x1000.webp?v=1735924797"",
+        ""offers"": {
+          ""@type"": ""Offer"",
+          ""priceCurrency"": ""USD"",
+          ""price"": ""2.50""
+        }
+      }
+    ]
+  }
+}
+</script>",,,LEAF it to us - power up!,,,,,,,,,,,,,,,,,,lb,,,true,,,active
+protein-fusion-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/2_bc27df53-a363-4306-a8ca-8f9a9968d75c.png?v=1736000706,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-fusion-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/3_8e6236e2-efc7-403f-b6c3-2affe2351b81.png?v=1736000706,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-fusion-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/ProteinFusionwithFlowers.heic?v=1736000706,4,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-fusion-salad-bowl,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0609/5408/3527/files/Untitleddesign_2.png?v=1736000706,5,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
