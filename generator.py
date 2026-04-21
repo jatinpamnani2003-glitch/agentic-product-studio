@@ -161,6 +161,18 @@ Target Audience: Health conscious consumers seeking fresh, flavorful meals
 _TITLE_MIN = 65
 _TITLE_MAX = 80
 
+
+def _normalize_title_separators(title: str) -> str:
+    """
+    Convert ' - ' (space-hyphen-space used as segment separator) into ' – '
+    (space-em-dash-space). Only touches separators — hyphens inside compound
+    words ('zero-drop', 'pesticide-free') never have spaces on both sides, so
+    they're untouched.
+    """
+    if not title:
+        return title
+    return title.replace(" - ", " – ")
+
 # Placeholder phrases we strip from description lines as a safety net. Matched
 # as whole-word patterns on the VALUE side of "Field: Value" lines.
 _PLACEHOLDER_RE = re.compile(
@@ -328,6 +340,7 @@ def _generate_one(client: anthropic.Anthropic, system_blocks: list[dict], produc
             output_format=AgenticContent,
         )
         content: AgenticContent = response.parsed_output
+        normalized_title = _normalize_title_separators(content.agent_title)
         cleaned_desc, dropped = _scrub_placeholders(content.agent_description)
         if dropped:
             print(
@@ -337,7 +350,7 @@ def _generate_one(client: anthropic.Anthropic, system_blocks: list[dict], produc
         return {
             "row_index": product["row_index"],
             "handle": product["handle"],
-            "title": content.agent_title,
+            "title": normalized_title,
             "description": cleaned_desc,
             "title_trimmed": False,
             "placeholder_lines_dropped": dropped,
@@ -384,21 +397,28 @@ def _correct_title(client: anthropic.Anthropic, product: dict, current_title: st
 
     if n > _TITLE_MAX:
         user_prompt = (
-            f"This product title is {n} characters and must be shortened to "
-            f"75-80 characters. Keep the most important attributes. "
+            f"This product title is {n} characters and MUST be shortened to "
+            f"75-80 characters — no longer, no shorter. Keep the most important "
+            f"attributes. Use ' – ' (em dash, U+2013, with spaces on both "
+            f"sides) to separate segments, NEVER regular hyphens. "
             f"Current title: {current_title}. "
             f"Product name: {product_name}. "
-            f"Return ONLY the shortened title, nothing else."
+            f"Count the characters of your response before returning — it MUST "
+            f"be 75-80 characters. Return ONLY the shortened title, nothing else."
         )
     else:  # n < _TITLE_MIN
         ctx = _title_product_context(product)
         user_prompt = (
-            f"This product title is only {n} characters and should be 65-80 "
-            f"characters for maximum information density. Add more "
-            f"differentiating attributes from the product data. "
+            f"This product title is only {n} characters. It MUST be between 65 "
+            f"and 80 characters — no shorter. Add 1-3 more differentiating "
+            f"attributes from the product data (ingredients, size, material, "
+            f"dietary info, use case, etc.) until you reach at least 65 "
+            f"characters. Use ' – ' (em dash, U+2013, with spaces on both "
+            f"sides) to separate segments, NEVER regular hyphens. "
             f"Current title: {current_title}. "
             f"Product data: {ctx}. "
-            f"Return ONLY the expanded title, nothing else."
+            f"Count the characters of your response before returning — it MUST "
+            f"be 65-80 characters. Return ONLY the expanded title, nothing else."
         )
 
     response = client.messages.parse(
@@ -407,7 +427,8 @@ def _correct_title(client: anthropic.Anthropic, product: dict, current_title: st
         messages=[{"role": "user", "content": user_prompt}],
         output_format=ShortTitle,
     )
-    return response.parsed_output.agent_title.strip().strip('"').strip("'")
+    raw = response.parsed_output.agent_title.strip().strip('"').strip("'")
+    return _normalize_title_separators(raw)
 
 
 def _out_of_range(title: str) -> bool:
@@ -525,11 +546,25 @@ def _enforce_title_length(
                 flush=True,
             )
 
+    # Diagnostic: any title still out of range after both passes + safety net?
+    stragglers = [
+        r for r in results.values()
+        if not r.get("error") and _out_of_range(r.get("title", ""))
+    ]
+    for r in stragglers:
+        t = r["title"]
+        print(
+            f"[title-warn] {r['handle']} still out of range after all passes: "
+            f"{len(t)} chars -> {t!r}",
+            flush=True,
+        )
+
     if progress_cb and adjustments:
         progress_cb({
             "type": "title_correction_complete",
             "adjustments": adjustments,
-            "total": len(adjustments),
+            "total_adjustments": len(adjustments),
+            "stragglers": len(stragglers),
         })
     return adjustments
 
@@ -1053,5 +1088,18 @@ def run_generation(
     #    fill gaps via API, normalize field names, sort by priority.
     results = checkpoint.as_results()
     _run_field_consistency_pass(client, products, results, checkpoint, progress_cb)
+
+    # 4. Final safety net: every title must use em-dash separators, not regular
+    #    hyphens. Catches anything that slipped past the per-call normalizers
+    #    (e.g. titles inherited from an older checkpoint).
+    results = checkpoint.as_results()
+    for r in results.values():
+        if r.get("error"):
+            continue
+        normalized = _normalize_title_separators(r.get("title", ""))
+        if normalized != r.get("title", ""):
+            r["title"] = normalized
+            checkpoint.set(r["row_index"], r)
+            print(f"[sep-normalized] {r['handle']}: hyphen separators -> em dash", flush=True)
 
     return checkpoint.as_results()
